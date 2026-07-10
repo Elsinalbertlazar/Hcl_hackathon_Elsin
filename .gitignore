@@ -1,0 +1,5 @@
+.codex_work/
+.codex_aml_work/
+output/
+.env
+*.log
